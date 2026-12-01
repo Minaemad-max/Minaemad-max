@@ -20,7 +20,7 @@ def font(size, bold=False):
 
 F_SMALL = font(16, True)
 F_NAME = font(62, True)
-F_ROLE = font(24)
+F_ROLE = font(21)
 F_TAG = font(17)
 F_PILL = font(13, True)
 F_CODE = font(15)
@@ -66,7 +66,7 @@ def draw_frame(frame):
 
     # Left identity panel
     d.rounded_rectangle((76, 80, 84, 308), radius=4, fill=(105, 161, 255, 255))
-    d.text((110, 94), "SOFTWARE DEVELOPER", font=F_SMALL, fill=(145, 168, 255, 255), stroke_width=0)
+    d.text((110, 94), "FULL-STACK DEVELOPER", font=F_SMALL, fill=(145, 168, 255, 255), stroke_width=0)
 
     # Typing reveal for the name, followed by a long readable hold.
     name = "Mina Emad"
@@ -76,16 +76,16 @@ def draw_frame(frame):
         cursor_x = 108 + d.textlength(name[:typed], font=F_NAME) + 5
         d.rounded_rectangle((int(cursor_x), 151, int(cursor_x + 4), 207), radius=2, fill=(139, 233, 253, 255))
 
-    d.text((110, 225), "Frontend Engineering  ·  React  ·  JavaScript",
+    d.text((110, 225), "React  ·  Node.js  ·  TypeScript  ·  Cloud",
            font=F_ROLE, fill=(199, 210, 232, 255))
-    d.text((110, 270), "Building responsive interfaces and thoughtful web experiences.",
+    d.text((110, 270), "Engineering secure, scalable products from UI to infrastructure.",
            font=F_TAG, fill=(145, 160, 188, 255))
 
     # Skill pills
     pills = [
         (110, 315, 236, "REACT", (22, 41, 68, 255), (61, 107, 154, 255)),
-        (248, 315, 390, "JAVASCRIPT", (32, 35, 74, 255), (102, 107, 210, 255)),
-        (402, 315, 514, "WEB UI", (40, 32, 68, 255), (138, 105, 201, 255)),
+        (248, 315, 390, "NODE.JS", (32, 35, 74, 255), (102, 107, 210, 255)),
+        (402, 315, 514, "DOCKER", (40, 32, 68, 255), (138, 105, 201, 255)),
     ]
     for x, y, right, label, fill, outline in pills:
         d.rounded_rectangle((x, y, right, y + 35), radius=17, fill=fill, outline=outline, width=2)
@@ -112,15 +112,15 @@ def draw_frame(frame):
     for idx, color in enumerate(((255, 107, 117, 255), (247, 198, 106, 255), (93, 214, 160, 255))):
         xx = x0 + 24 + idx * 19
         d.ellipse((xx - 5, y0 + 16, xx + 5, y0 + 26), fill=color)
-    title = "App.jsx"
+    title = "platform.ts"
     tb = d.textbbox((0, 0), title, font=F_TINY)
     d.text(((x0 + x1 - (tb[2] - tb[0])) / 2, y0 + 14), title, font=F_TINY, fill=(135, 152, 184, 255))
 
     code = [
-        (82, [("01", (142, 157, 187, 255)), ("function ", (199, 146, 234, 255)), ("Developer", (130, 170, 255, 255)), ("() {", (214, 222, 235, 255))]),
-        (116, [("02", (142, 157, 187, 255)), ("  return ", (199, 146, 234, 255)), ("(", (214, 222, 235, 255))]),
-        (150, [("03", (142, 157, 187, 255)), ("    <Build ", (139, 233, 253, 255)), ("withPurpose", (248, 199, 126, 255)), (" />", (139, 233, 253, 255))]),
-        (184, [("04", (142, 157, 187, 255)), ("  );", (214, 222, 235, 255))]),
+        (82, [("01", (142, 157, 187, 255)), ("async ", (199, 146, 234, 255)), ("function ", (199, 146, 234, 255)), ("buildPlatform", (130, 170, 255, 255)), ("() {", (214, 222, 235, 255))]),
+        (116, [("02", (142, 157, 187, 255)), ("  const api = ", (214, 222, 235, 255)), ("NestJS", (248, 199, 126, 255)), ("();", (214, 222, 235, 255))]),
+        (150, [("03", (142, 157, 187, 255)), ("  return ", (199, 146, 234, 255)), ("<App ", (139, 233, 253, 255)), ("stack=", (248, 199, 126, 255)), ("Full-Stack", (126, 231, 135, 255)), (" />", (139, 233, 253, 255))]),
+        (184, [("04", (142, 157, 187, 255)), ("  deployWithDocker();", (139, 233, 253, 255))]),
         (218, [("05", (142, 157, 187, 255)), ("}", (214, 222, 235, 255))]),
     ]
     for yy, segments in code:
@@ -142,7 +142,7 @@ def draw_frame(frame):
                         fill=(28, 39, 63, 255))
     d.rounded_rectangle((x0 + 28, y0 + 238, x0 + 28 + progress, y0 + 244), radius=3,
                         fill=(111, 139, 255, 255))
-    d.text((x1 - 92, y0 + 226), "READY TO BUILD", font=F_TINY, fill=(100, 118, 148, 255))
+    d.text((x1 - 92, y0 + 226), "FULL-STACK DELIVERY", font=F_TINY, fill=(100, 118, 148, 255))
 
     # Small footer
     d.text((900, 384), "MINAEMAD-MAX  ·  GITHUB", font=F_TINY, fill=(113, 130, 163, 255))
