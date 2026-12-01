@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" role="img" aria-labelledby="title desc">
+  <title id="title">Mina Emad — Software Developer</title>
+  <desc id="desc">A dark, modern developer profile banner with a code editor illustration and a blue violet gradient.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#090F1D"/>
+      <stop offset="0.55" stop-color="#101B31"/>
+      <stop offset="1" stop-color="#17112D"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#53D8FB"/>
+      <stop offset="0.55" stop-color="#718BFF"/>
+      <stop offset="1" stop-color="#B28CFF"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="75%" cy="45%" r="55%">
+      <stop offset="0" stop-color="#5865F2" stop-opacity=".32"/>
+      <stop offset="1" stop-color="#5865F2" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#9BB7FF" stroke-opacity=".075" stroke-width="1"/>
+    </pattern>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="150%">
+      <feDropShadow dx="0" dy="18" stdDeviation="18" flood-color="#000" flood-opacity=".35"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="420" rx="28" fill="url(#bg)"/>
+  <rect width="1200" height="420" rx="28" fill="url(#grid)"/>
+  <rect width="1200" height="420" rx="28" fill="url(#glow)"/>
+  <circle cx="1090" cy="48" r="170" fill="none" stroke="#8A9BFF" stroke-opacity=".14" stroke-width="1.5"/>
+  <circle cx="1090" cy="48" r="126" fill="none" stroke="#8A9BFF" stroke-opacity=".12" stroke-width="1.5"/>
+  <path d="M0 340 C210 270 300 440 520 350 S850 250 1200 320" fill="none" stroke="url(#accent)" stroke-opacity=".16" stroke-width="2"/>
+
+  <g transform="translate(76 80)">
+    <rect x="0" y="0" width="8" height="228" rx="4" fill="url(#accent)"/>
+    <text x="34" y="34" fill="#91A8FF" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" letter-spacing="4">SOFTWARE DEVELOPER</text>
+    <text x="30" y="112" fill="#F5F7FF" font-family="Arial, Helvetica, sans-serif" font-size="62" font-weight="700" letter-spacing="-2">Mina Emad</text>
+    <text x="34" y="158" fill="#C7D2E8" font-family="Arial, Helvetica, sans-serif" font-size="24">Frontend Engineering · React · JavaScript</text>
+    <text x="34" y="202" fill="#91A0BC" font-family="Arial, Helvetica, sans-serif" font-size="17">Building responsive interfaces and thoughtful web experiences.</text>
+    <g transform="translate(34 236)">
+      <rect width="126" height="34" rx="17" fill="#162944" stroke="#3D6B9A"/>
+      <text x="63" y="22" text-anchor="middle" fill="#C5EDFF" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">REACT</text>
+      <rect x="138" width="142" height="34" rx="17" fill="#20234A" stroke="#666BD2"/>
+      <text x="209" y="22" text-anchor="middle" fill="#D9DBFF" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">JAVASCRIPT</text>
+      <rect x="292" width="112" height="34" rx="17" fill="#282044" stroke="#8A69C9"/>
+      <text x="348" y="22" text-anchor="middle" fill="#E6D9FF" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">WEB UI</text>
+    </g>
+  </g>
+
+  <g transform="translate(710 78)" filter="url(#shadow)">
+    <rect width="414" height="264" rx="18" fill="#0A1020" stroke="#405178" stroke-opacity=".85"/>
+    <path d="M0 18Q0 0 18 0H396Q414 0 414 18V42H0Z" fill="#18243B"/>
+    <circle cx="24" cy="21" r="5" fill="#FF6B75"/>
+    <circle cx="43" cy="21" r="5" fill="#F7C66A"/>
+    <circle cx="62" cy="21" r="5" fill="#5DD6A0"/>
+    <text x="207" y="25" text-anchor="middle" fill="#8798B8" font-family="Arial, Helvetica, sans-serif" font-size="11">App.jsx</text>
+    <g font-family="Courier New, monospace" font-size="15">
+      <text x="26" y="82" fill="#8E9DBB">01</text>
+      <text x="60" y="82" fill="#C792EA">function</text>
+      <text x="139" y="82" fill="#82AAFF">Developer</text>
+      <text x="235" y="82" fill="#D6DEEB">() {</text>
+      <text x="26" y="116" fill="#8E9DBB">02</text>
+      <text x="60" y="116" fill="#C792EA">return</text>
+      <text x="121" y="116" fill="#D6DEEB"> (</text>
+      <text x="26" y="150" fill="#8E9DBB">03</text>
+      <text x="78" y="150" fill="#8BE9FD">&lt;Build</text>
+      <text x="145" y="150" fill="#F8C77E">withPurpose</text>
+      <text x="263" y="150" fill="#8BE9FD">/&gt;</text>
+      <text x="26" y="184" fill="#8E9DBB">04</text>
+      <text x="60" y="184" fill="#D6DEEB">);</text>
+      <text x="26" y="218" fill="#8E9DBB">05</text>
+      <text x="60" y="218" fill="#D6DEEB">}</text>
+    </g>
+    <rect x="28" y="238" width="160" height="4" rx="2" fill="url(#accent)" opacity=".9"/>
+    <text x="385" y="246" text-anchor="end" fill="#647694" font-family="Arial, Helvetica, sans-serif" font-size="10">READY TO BUILD</text>
+  </g>
+  <text x="1124" y="386" text-anchor="end" fill="#7182A3" font-family="Arial, Helvetica, sans-serif" font-size="12" letter-spacing="2">MINAEMAD-MAX · GITHUB</text>
+</svg>
