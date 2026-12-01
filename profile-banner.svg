@@ -26,9 +26,16 @@
 
   <rect width="1200" height="420" rx="28" fill="url(#bg)"/>
   <rect width="1200" height="420" rx="28" fill="url(#grid)"/>
-  <rect width="1200" height="420" rx="28" fill="url(#glow)"/>
+  <rect width="1200" height="420" rx="28" fill="url(#glow)" opacity=".72">
+    <animate attributeName="opacity" values=".42;.9;.42" dur="6s" repeatCount="indefinite"/>
+  </rect>
   <circle cx="1090" cy="48" r="170" fill="none" stroke="#8A9BFF" stroke-opacity=".14" stroke-width="1.5"/>
   <circle cx="1090" cy="48" r="126" fill="none" stroke="#8A9BFF" stroke-opacity=".12" stroke-width="1.5"/>
+  <g>
+    <circle cx="1090" cy="174" r="6" fill="#6ED8FF"/>
+    <circle cx="1090" cy="174" r="13" fill="none" stroke="#6ED8FF" stroke-opacity=".45" stroke-width="1.5"/>
+    <animateTransform attributeName="transform" type="rotate" from="0 1090 48" to="360 1090 48" dur="9s" repeatCount="indefinite"/>
+  </g>
   <path d="M0 340 C210 270 300 440 520 350 S850 250 1200 320" fill="none" stroke="url(#accent)" stroke-opacity=".16" stroke-width="2"/>
 
   <g transform="translate(76 80)">
@@ -37,6 +44,9 @@
     <text x="30" y="112" fill="#F5F7FF" font-family="Arial, Helvetica, sans-serif" font-size="62" font-weight="700" letter-spacing="-2">Mina Emad</text>
     <text x="34" y="158" fill="#C7D2E8" font-family="Arial, Helvetica, sans-serif" font-size="24">Frontend Engineering · React · JavaScript</text>
     <text x="34" y="202" fill="#91A0BC" font-family="Arial, Helvetica, sans-serif" font-size="17">Building responsive interfaces and thoughtful web experiences.</text>
+    <rect x="579" y="188" width="3" height="18" rx="1" fill="#8BE9FD">
+      <animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/>
+    </rect>
     <g transform="translate(34 236)">
       <rect width="126" height="34" rx="17" fill="#162944" stroke="#3D6B9A"/>
       <text x="63" y="22" text-anchor="middle" fill="#C5EDFF" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">REACT</text>
@@ -66,12 +76,21 @@
       <text x="78" y="150" fill="#8BE9FD">&lt;Build</text>
       <text x="145" y="150" fill="#F8C77E">withPurpose</text>
       <text x="263" y="150" fill="#8BE9FD">/&gt;</text>
+      <rect x="292" y="137" width="3" height="17" rx="1" fill="#8BE9FD">
+        <animate attributeName="opacity" values="1;0;1" dur=".9s" repeatCount="indefinite"/>
+      </rect>
       <text x="26" y="184" fill="#8E9DBB">04</text>
       <text x="60" y="184" fill="#D6DEEB">);</text>
       <text x="26" y="218" fill="#8E9DBB">05</text>
       <text x="60" y="218" fill="#D6DEEB">}</text>
     </g>
-    <rect x="28" y="238" width="160" height="4" rx="2" fill="url(#accent)" opacity=".9"/>
+    <rect x="28" y="238" width="160" height="4" rx="2" fill="url(#accent)" opacity=".9">
+      <animate attributeName="width" values="90;330;90" dur="4s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="12" y="48" width="390" height="2" rx="1" fill="url(#accent)" opacity="0">
+      <animate attributeName="y" values="48;226;48" dur="5s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;.35;0" dur="5s" repeatCount="indefinite"/>
+    </rect>
     <text x="385" y="246" text-anchor="end" fill="#647694" font-family="Arial, Helvetica, sans-serif" font-size="10">READY TO BUILD</text>
   </g>
   <text x="1124" y="386" text-anchor="end" fill="#7182A3" font-family="Arial, Helvetica, sans-serif" font-size="12" letter-spacing="2">MINAEMAD-MAX · GITHUB</text>
