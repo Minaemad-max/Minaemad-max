@@ -1,7 +1,7 @@
 <!-- Mina Emad | GitHub Profile -->
 
 <p align="center">
-  <img src="./profile-banner.svg?v=2" alt="Animated banner — Mina Emad, Software Developer" width="100%" />
+  <img src="./profile-banner.gif?v=3" alt="Animated banner — Mina Emad, Software Developer" width="100%" />
 </p>
 
 <h1 align="center">Mina Emad</h1>
