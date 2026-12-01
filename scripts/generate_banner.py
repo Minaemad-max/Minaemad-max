@@ -148,14 +148,17 @@ def draw_frame(frame):
     d.text((900, 384), "MINAEMAD-MAX  ·  GITHUB", font=F_TINY, fill=(113, 130, 163, 255))
     return im.convert("RGB")
 
-frames = [draw_frame(i) for i in range(FRAMES)]
+raw_frames = [draw_frame(i) for i in range(FRAMES)][::4]
+small_frames = [frame.resize((900, 315), Image.Resampling.LANCZOS) for frame in raw_frames]
+palette = small_frames[0].convert("P", palette=Image.Palette.ADAPTIVE, colors=32)
+frames = [frame.quantize(palette=palette, dither=Image.Dither.NONE) for frame in small_frames]
 frames[0].save(
     OUT,
     save_all=True,
     append_images=frames[1:],
-    duration=100,
+    duration=180,
     loop=0,
     optimize=True,
-    disposal=2,
+    disposal=1,
 )
 print(f"Created {OUT} ({OUT.stat().st_size} bytes)")
