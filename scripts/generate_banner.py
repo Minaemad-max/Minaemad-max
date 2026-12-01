@@ -23,7 +23,7 @@ F_NAME = font(62, True)
 F_ROLE = font(21)
 F_TAG = font(17)
 F_PILL = font(13, True)
-F_CODE = font(15)
+F_CODE = font(13)
 F_TINY = font(11)
 
 def lerp(a, b, t):
@@ -76,9 +76,9 @@ def draw_frame(frame):
         cursor_x = 108 + d.textlength(name[:typed], font=F_NAME) + 5
         d.rounded_rectangle((int(cursor_x), 151, int(cursor_x + 4), 207), radius=2, fill=(139, 233, 253, 255))
 
-    d.text((110, 225), "React  ·  Node.js  ·  TypeScript  ·  Cloud",
+    d.text((110, 225), "React  ·  Node.js  ·  TypeScript  ·  APIs",
            font=F_ROLE, fill=(199, 210, 232, 255))
-    d.text((110, 270), "Engineering secure, scalable products from UI to infrastructure.",
+    d.text((110, 270), "Building scalable apps from UI to deployment.",
            font=F_TAG, fill=(145, 160, 188, 255))
 
     # Skill pills
@@ -117,7 +117,7 @@ def draw_frame(frame):
     d.text(((x0 + x1 - (tb[2] - tb[0])) / 2, y0 + 14), title, font=F_TINY, fill=(135, 152, 184, 255))
 
     code = [
-        (82, [("01", (142, 157, 187, 255)), ("async ", (199, 146, 234, 255)), ("function ", (199, 146, 234, 255)), ("buildPlatform", (130, 170, 255, 255)), ("() {", (214, 222, 235, 255))]),
+        (82, [("01", (142, 157, 187, 255)), ("async ", (199, 146, 234, 255)), ("function ", (199, 146, 234, 255)), ("build", (130, 170, 255, 255)), ("() {", (214, 222, 235, 255))]),
         (116, [("02", (142, 157, 187, 255)), ("  const api = ", (214, 222, 235, 255)), ("NestJS", (248, 199, 126, 255)), ("();", (214, 222, 235, 255))]),
         (150, [("03", (142, 157, 187, 255)), ("  return ", (199, 146, 234, 255)), ("<App ", (139, 233, 253, 255)), ("stack=", (248, 199, 126, 255)), ("Full-Stack", (126, 231, 135, 255)), (" />", (139, 233, 253, 255))]),
         (184, [("04", (142, 157, 187, 255)), ("  deployWithDocker();", (139, 233, 253, 255))]),
@@ -142,7 +142,7 @@ def draw_frame(frame):
                         fill=(28, 39, 63, 255))
     d.rounded_rectangle((x0 + 28, y0 + 238, x0 + 28 + progress, y0 + 244), radius=3,
                         fill=(111, 139, 255, 255))
-    d.text((x1 - 92, y0 + 226), "FULL-STACK DELIVERY", font=F_TINY, fill=(100, 118, 148, 255))
+    d.text((x1 - 160, y0 + 226), "FULL-STACK DELIVERY", font=F_TINY, fill=(100, 118, 148, 255))
 
     # Small footer
     d.text((900, 384), "MINAEMAD-MAX  ·  GITHUB", font=F_TINY, fill=(113, 130, 163, 255))
