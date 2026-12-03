@@ -1,6 +1,8 @@
 <!-- Mina Emad | Full-Stack Developer Portfolio -->
 <p align="center"><img src="./profile-banner.gif?v=4" alt="Mina Emad — Full-Stack Developer" width="100%" /></p>
 
+<p align="center"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=Full-Stack+Developer;Software+Engineer+%26+Technical+Lead;Mentoring+developers+in+JavaScript;Building+secure%2C+scalable+web+platforms" alt="Typing animation" /></p>
+
 <table align="center" width="100%">
   <tr>
     <td width="160" align="center" valign="middle"><img src="./assets/mina-emad.jpg" alt="Mina Emad" width="132" /></td>
@@ -8,167 +10,155 @@
       <h1>Mina Emad</h1>
       <h3>Full-Stack Developer · Software Engineer · Technical Lead</h3>
       <p>Building secure, scalable web platforms — from polished interfaces and robust APIs to data systems and deployment pipelines.</p>
-      <p><img src="https://img.shields.io/badge/Experience-4%2B%20Years-58A6FF?style=flat-square" alt="4+ years experience" /> <img src="https://img.shields.io/badge/Focus-Full--Stack%20Engineering-8957E5?style=flat-square" alt="Full-stack engineering" /> <img src="https://img.shields.io/badge/Location-Alexandria%2C%20Egypt-238636?style=flat-square" alt="Alexandria, Egypt" /></p>
+      <p><img src="https://img.shields.io/badge/Experience-4%2B%20Years-58A6FF?style=flat-square" alt="4+ years of experience" /> <img src="https://img.shields.io/badge/Location-Alexandria%2C%20Egypt-58A6FF?style=flat-square" alt="Based in Alexandria, Egypt" /> <img src="https://img.shields.io/badge/Status-Open%20to%20Work-2ea043?style=flat-square" alt="Open to work" /></p>
     </td>
   </tr>
 </table>
 
-<p align="center">
-  <a href="https://linkedin.com/in/minaemad-dev"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:minaemad67589@gmail.com"><img src="https://img.shields.io/badge/Email-Contact%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://github.com/Minaemad-max"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+> 🚀 I turn complex problems into clean, production-ready software — and help teams and learners grow while doing it.
+
+---
+
+## 🧑‍💻 About Me
+
+- 🎓 **BSc in Computer Science**, Alexandria University.
+- 💼 **Technical Lead & Full-Stack Developer** — I design and ship production web platforms with React, Node.js, and PostgreSQL.
+- 🏫 **Supervisor & Mentor at Amit Learning** — supervising a team of 4 and mentoring 30+ developers.
+- 🌱 **Software & Web Development Diploma** — the strongest graduate, with an exceptional project rating.
+- 🧑‍🏫 **Programming Instructor** — teaching JavaScript, C#, Python, and web development with clear, practical explanations.
+- 💡 **Focus areas:** secure APIs, database design, scalable architecture, and clean, maintainable code.
+- 🎯 **Goal:** build products people love to use — and make complex ideas simple to learn.
+
+---
+
+## 🧠 What I Do Best
+
+| Area | Highlights |
+| --- | --- |
+| 💻 **Full-Stack Development** | End-to-end web platforms with React, Node.js, Express, and PostgreSQL |
+| 🛡️ **Secure Engineering** | JWT auth, role-based access, input validation, and safe API design |
+| 📊 **Data & Systems** | Database design, analytics dashboards, and reliable pipelines |
+| 🧑‍🏫 **Teaching & Mentoring** | Practical courses, real projects, and one-to-one guidance for new developers |
+| 🚀 **Leadership & Delivery** | Leading teams, reviewing code, and shipping on time |
+
+---
+
+## 🛠️ Tech Stack
+
+### 🎨 Frontend
+
+<p>
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black" alt="React" />
+  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js" />
+  <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white" alt="Bootstrap" />
+  <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
+</p>
+
+### ⚙️ Backend & Data
+
+<p>
+  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
+  <img src="https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white" alt="Express" />
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
+  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB" />
+  <img src="https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" alt="SQL Server" />
+</p>
+
+### 💻 Languages
+
+<p>
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white" alt="C#" />
+  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++" />
+</p>
+
+### 🧰 Tools & Platforms
+
+<p>
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
+  <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel" />
+  <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" alt="Postman" />
+  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="VS Code" />
+  <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" alt="Figma" />
 </p>
 
 ---
 
-## 01 / DEVELOPER PROFILE
+## 📊 GitHub Stats
 
-```ts
-type Engineer = {
-  role: string;
-  experience: string;
-  strengths: string[];
-  frontend: string[];
-  backend: string[];
-  data: string[];
-  delivery: string[];
-};
-
-const mina: Engineer = {
-  role: "Full-Stack Developer",
-  experience: "4+ years",
-  strengths: [
-    "Scalable web platforms",
-    "Secure APIs & distributed services",
-    "Performance optimization",
-    "Technical mentoring"
-  ],
-  frontend: ["React", "Next.js", "TypeScript"],
-  backend: ["Node.js", "NestJS", "Laravel"],
-  data: ["PostgreSQL", "MongoDB", "Redis"],
-  delivery: ["Docker", "GitHub Actions", "CI/CD"]
-};
-```
-
-I’m a Full-Stack Developer with 4+ years of engineering experience across frontend development, backend services, databases, and DevOps. My work focuses on building maintainable applications, secure APIs, reliable data flows, and production-ready delivery pipelines.
-
-Currently working remotely with **UNOPS**, after contributing to product development, backend engineering, and developer mentorship across multiple teams.
-
-## 02 / ENGINEERING IMPACT
-
-<table width="100%">
-  <tr>
-    <td align="center" width="25%"><h2>99.9%</h2><sub>Service uptime</sub></td>
-    <td align="center" width="25%"><h2>40%</h2><sub>Lower PostgreSQL query latency</sub></td>
-    <td align="center" width="25%"><h2>30+</h2><sub>Developers mentored</sub></td>
-    <td align="center" width="25%"><h2>70%</h2><sub>Faster deployment cycles</sub></td>
-  </tr>
-</table>
-<sub>Impact figures are taken from my professional CV.</sub>
-
-## 03 / FULL-STACK ARCHITECTURE
-<p align="center"><img src="./assets/fullstack-architecture.svg" alt="Full-stack engineering architecture from frontend through APIs and data to delivery" width="100%" /></p>
-
-## 04 / TECH STACK BY CATEGORY
-
-### Frontend Engineering
-<p><img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,redux,tailwind,html,css,vite&theme=dark" alt="React, Next.js, TypeScript, JavaScript, Redux, Tailwind, HTML, CSS and Vite" /></p>
-`React.js · Next.js · TypeScript · JavaScript ES6+ · Redux Toolkit · Tailwind CSS · HTML5 · CSS3 · Vite`
-
-### Backend & API Engineering
-<p><img src="https://skillicons.dev/icons?i=nodejs,express,nestjs,laravel,php,python,graphql&theme=dark" alt="Node.js, Express, NestJS, Laravel, PHP, Python and GraphQL" /></p>
-`Node.js · Express.js · NestJS · Laravel · PHP · Python · RESTful APIs · GraphQL · Microservices · JWT · OAuth2`
-
-### Databases & Caching
-<p><img src="https://skillicons.dev/icons?i=postgres,mongodb,mysql,redis,prisma&theme=dark" alt="PostgreSQL, MongoDB, MySQL, Redis and Prisma" /></p>
-`PostgreSQL · MongoDB · MySQL · Redis · Prisma · TypeORM · Eloquent · Indexing · Query Optimization`
-
-### DevOps, Cloud & Tooling
-<p><img src="https://skillicons.dev/icons?i=docker,githubactions,git,github,linux,nginx,postman&theme=dark" alt="Docker, GitHub Actions, Git, GitHub, Linux, Nginx and Postman" /></p>
-`Docker · GitHub Actions · CI/CD · Git · GitHub · Linux · Nginx · Postman · Cloudflare`
-
-### Engineering Practices
-- Clean architecture, modular design, and service-oriented systems
-- Automated unit and integration testing; test-driven development
-- Secure authentication and authorization
-- Code reviews, technical mentoring, and Agile / Scrum
-- Performance profiling, observability, and database optimization
-
-## 05 / PROFESSIONAL EXPERIENCE
-
-| Period | Organization | Role | Engineering focus |
-|---|---|---|---|
-| **09/2025 – Present** | **UNOPS** · Remote | Junior Full-Stack Developer | React, TypeScript, Node.js, REST microservices, PostgreSQL, automated testing |
-| **01/2025 – 09/2025** | **Amit Learning** · Alexandria | Full-Stack Developer Supervisor & Mentor | Mentored 30+ developers, code reviews, React, Laravel, NestJS, API refactoring |
-| **06/2024 – 01/2025** | **Ideas Gate** | Full-Stack Developer | Multi-tenant SaaS, Next.js, React, Node.js, MongoDB, payment flows, Docker, CI/CD |
-| **06/2023 – 05/2024** | **Mark Topia** | Backend Developer | Node.js, Express, PostgreSQL, JWT, OAuth2, Redis, BullMQ |
-| **07/2022 – 05/2023** | **I Space** | Frontend Developer | React, Tailwind CSS, accessibility, code splitting, lazy loading, Lighthouse optimization |
-
-## 06 / SELECTED WORK & PUBLIC REPOSITORIES
-
-<table width="100%">
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://sallytrade.com"><img src="https://raw.githubusercontent.com/Minaemad-max/SallyTrade/main/images/social-preview.jpg" alt="Sally International Trading website preview" width="100%" /></a>
-      <h3>Sally International Trading</h3>
-      <p>Bilingual corporate export website with English and Arabic pages, product catalog, SEO metadata, PHP inquiry handling, and PWA support.</p>
-      <p><code>HTML</code> <code>CSS</code> <code>JavaScript</code> <code>PHP</code> <code>PWA</code></p>
-      <a href="https://github.com/Minaemad-max/SallyTrade">Repository</a> · <a href="https://sallytrade.com">Live website</a>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/Minaemad-max/React-Car-Rental-Website-master"><img src="https://raw.githubusercontent.com/Minaemad-max/React-Car-Rental-Website-master/master/src/assets/all-images/slider-img/slider-1.jpg" alt="Car rental website visual" width="100%" /></a>
-      <h3>React Car Rental</h3>
-      <p>Car-rental web interface built with React 18, responsive components, routing, and reusable UI elements.</p>
-      <p><code>React 18</code> <code>Bootstrap</code> <code>React Router</code> <code>Reactstrap</code></p>
-      <a href="https://github.com/Minaemad-max/React-Car-Rental-Website-master">View repository</a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/Minaemad-max/IT-Company-Website-main"><img src="https://raw.githubusercontent.com/Minaemad-max/IT-Company-Website-main/master/images/img1.jpg" alt="IT company website visual" width="100%" /></a>
-      <h3>IT Company Website</h3>
-      <p>Responsive multi-section company website covering services, portfolio, team, careers, contact, and FAQ.</p>
-      <p><code>HTML</code> <code>CSS</code> <code>Bootstrap</code> <code>JavaScript</code> <code>PHP</code></p>
-      <a href="https://github.com/Minaemad-max/IT-Company-Website-main">View repository</a>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/Minaemad-max/Burger_House_06-03-24-main"><img src="https://raw.githubusercontent.com/Minaemad-max/Burger_House_06-03-24-main/master/assets/header.png" alt="Burger House restaurant website visual" width="100%" /></a>
-      <h3>Burger House</h3>
-      <p>Restaurant landing page with featured offers, menu cards, events, and reservation sections.</p>
-      <p><code>HTML</code> <code>CSS</code> <code>JavaScript</code></p>
-      <a href="https://github.com/Minaemad-max/Burger_House_06-03-24-main">View repository</a>
-    </td>
-  </tr>
-</table>
-
-## 07 / EDUCATION & CERTIFICATIONS
-
-**B.Sc. in Cybersecurity**  
-Alexandria National University · Alexandria, Egypt
-
-**Professional certifications**
-- IBM — Full Stack Software Developer Professional Certificate
-- Meta — Backend Developer and Frontend Developer Certificates
-- UC San Diego — Data Structures & Performance
-- Stanford Online — Algorithms: Design & Analysis
-- IEEE Computer Society — Certified Software Development Professional (CSDP)
-- IBM / Coursera — Cybersecurity Analyst & Cloud Security
-- Google — IT Automation with Python Professional Certificate
-- HackerRank — Software Engineer & Problem Solving (Advanced)
-
-## 08 / GITHUB ACTIVITY
 <p align="center">
-  <img height="175" src="https://github-readme-stats.vercel.app/api?username=Minaemad-max&show_icons=true&rank_icon=github&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=BC8CFF&text_color=C9D1D9" alt="GitHub statistics" />
-  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Minaemad-max&layout=compact&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9" alt="Most used languages" />
+  <img src="https://github-readme-stats.vercel.app/api?username=Minaemad-max&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="Mina Emad's GitHub stats" width="49%" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Minaemad-max&layout=compact&theme=tokyonight&hide_border=true" alt="Mina Emad's top languages" width="49%" />
 </p>
-<p align="center"><img src="https://streak-stats.demolab.com?user=Minaemad-max&theme=tokyonight&hide_border=true&background=0D1117&ring=58A6FF&fire=BC8CFF&currStreakLabel=58A6FF" alt="GitHub contribution streak" width="75%" /></p>
-<p align="center"><img src="https://github-readme-activity-graph.vercel.app/graph?username=Minaemad-max&bg_color=0D1117&color=C9D1D9&line=58A6FF&point=BC8CFF&area=true&hide_border=true" alt="GitHub activity graph" width="100%" /></p>
-<p align="center"><img src="https://raw.githubusercontent.com/Minaemad-max/Minaemad-max/output/github-contribution-grid-snake-dark.svg" alt="Animated contribution snake" width="100%" /></p>
 
-## 09 / LET'S CONNECT
 <p align="center">
-  <a href="mailto:minaemad67589@gmail.com"><img src="https://img.shields.io/badge/Email-minaemad67589%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Mina" /></a>
-  <a href="https://linkedin.com/in/minaemad-dev"><img src="https://img.shields.io/badge/LinkedIn-Mina%20Emad-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Mina on LinkedIn" /></a>
+  <img src="https://streak-stats.demolab.com?user=Minaemad-max&theme=tokyonight&hide_border=true" alt="Mina Emad's GitHub contribution streak" width="70%" />
 </p>
-<p align="center"><sub>Arabic — Native · English — Fluent · French — Elementary</sub></p>
-<p align="center"><strong>Design thoughtfully. Engineer reliably. Ship with impact.</strong></p>
+
+---
+
+## 📈 Contribution Activity
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Minaemad-max&theme=tokyo-night&hide_border=true&area=true" alt="Mina Emad's contribution activity graph" width="100%" />
+</p>
+
+---
+
+## 🐍 Contribution Snake
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Minaemad-max/Minaemad-max/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Minaemad-max/Minaemad-max/output/github-contribution-grid-snake.svg" />
+    <img src="https://raw.githubusercontent.com/Minaemad-max/Minaemad-max/output/github-contribution-grid-snake-dark.svg" alt="Contribution snake animation" />
+  </picture>
+</p>
+
+---
+
+## 🏆 GitHub Trophies
+
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=Minaemad-max&theme=tokyonight&no-frame=true&row=1&column=6" alt="Mina Emad's GitHub trophies" />
+</p>
+
+---
+
+## 🌟 Featured Projects
+
+| Project | Description | Stack |
+| --- | --- | --- |
+| [🚀 **MinaEmad Portfolio**](https://github.com/Minaemad-max/MinaEmad-Portfolio) | My personal portfolio — a showcase of my projects, skills, and experience. | HTML · CSS · JavaScript |
+| [🚀 **My Portfolio**](https://github.com/Minaemad-max/my-portfolio) | A clean, modern portfolio website with responsive design and smooth interactions. | HTML · CSS · JavaScript |
+| [📚 **Learn JavaScript**](https://github.com/Minaemad-max/learn-javascript) | A complete JavaScript learning path — from fundamentals to advanced topics, with practical examples. | JavaScript |
+| [💼 **Learn SQL**](https://github.com/Minaemad-max/Learn-SQL) | Hands-on SQL tutorials and exercises for mastering database querying. | SQL |
+| [📝 **To Do List App**](https://github.com/Minaemad-max/To-Do-List-App) | A full-featured task manager with a clean UI and local persistence. | JavaScript |
+| [🌍 **Travel App**](https://github.com/Minaemad-max/travel-app) | A travel exploration app with destinations, details, and a polished interface. | JavaScript |
+| [🎓 **Education Platform**](https://github.com/Minaemad-max/Education-platform) | An online learning platform with courses, lessons, and student progress tracking. | JavaScript |
+
+---
+
+## 🤝 Let's Connect
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/mina-emad-5b2b54270/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" /></a>
+  <a href="https://www.facebook.com/mina.emad.545402/"><img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Connect on Facebook" /></a>
+  <a href="https://www.instagram.com/minaemadmax/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Connect on Instagram" /></a>
+  <a href="mailto:minaemadmax@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Mina Emad" /></a>
+</p>
+
+---
+
+*💬 Ask me about **JavaScript, React, Node.js, databases, or building your first full-stack project** — I love helping developers learn and grow.*
+
+<p align="center"><img src="https://capsule-render.vercel.app/api?type=waving&color=0:58A6FF,100:BC8CFF&height=120&section=footer" alt="" width="100%" /></p>
