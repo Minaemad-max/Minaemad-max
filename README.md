@@ -1,5 +1,5 @@
 <!-- Mina Emad | Full-Stack Developer Portfolio -->
-<p align="center"><img src="./profile-banner.png" alt="Mina Emad — Full-Stack Developer" width="100%" /></p>
+<p align="center"><img src="./profile-banner.gif?v=6" alt="Mina Emad — Full-Stack Developer" width="100%" /></p>
 
 <p align="center"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=Full-Stack+Developer;Software+Engineer+%26+Technical+Lead;Mentoring+developers+in+JavaScript;Building+secure%2C+scalable+web+platforms" alt="Typing animation" /></p>
 
